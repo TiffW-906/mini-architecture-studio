@@ -1,12 +1,12 @@
 {
- "version": "0.9.0-beta.2",
+ "version": "0.9.0-beta.3",
  "channel": "stable",
- "commit": "ae5d12e",
- "tag": "v0.9.0-beta.2",
- "published": "2026-12-24T07:19:41.515Z",
+ "commit": "4091cc8",
+ "tag": "v0.9.0-beta.3",
+ "published": "2026-12-24T09:18:26.372Z",
  "previous": {
-  "version": "0.9.0-beta.1",
-  "commit": "1981149",
-  "tag": "v0.9.0-beta.1"
+  "version": "0.9.0-beta.2",
+  "commit": "ae5d12e",
+  "tag": "v0.9.0-beta.2"
  }
 }
